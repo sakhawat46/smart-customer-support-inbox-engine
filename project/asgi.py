@@ -6,6 +6,8 @@ from django.core.asgi import get_asgi_application
 
 from project.routing import websocket_urlpatterns
 
+import utils.transport
+import utils.session
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "project.settings")
 
 django_asgi_app = get_asgi_application()
